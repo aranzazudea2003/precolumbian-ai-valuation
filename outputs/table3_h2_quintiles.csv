@@ -1,0 +1,6 @@
+quintile,lots,mean_gap,price_to_estimate,share_above_high_est
+Q1 (AI below),30,-0.59,1.06,0.53
+Q2,30,0.18,1.17,0.47
+Q3,30,0.43,1.02,0.4
+Q4,30,0.67,1.79,0.83
+Q5 (AI above),30,1.08,1.54,0.63

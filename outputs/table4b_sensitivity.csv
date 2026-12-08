@@ -1,0 +1,5 @@
+,LTV 40%,LTV 50%,LTV 60%
+Expert (estimate),1.9,6.28,9.61
+Hedonic regression,14.03,19.24,24.35
+LightGBM (text + photo),9.14,13.64,17.8
+Expert + AI,6.8,9.91,13.19

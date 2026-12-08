@@ -1,0 +1,5 @@
+,Impaired loans (%),Loss / amount lent (%),Worst loss (£)
+Expert (estimate),16.0,6.28,400.0
+Hedonic regression,40.0,19.24,453.31
+LightGBM (text + photo),32.0,13.64,347.63
+Expert + AI,24.67,9.91,637.33

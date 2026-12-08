@@ -1,0 +1,7 @@
+Model,MAE (log),Median abs. error (%),MAE (£),Δ MAE vs expert,95% CI
+Expert (estimate),0.604,75.0,405.933,0.0,–
+Hedonic regression,0.703,79.951,489.199,0.099,"[0.006, 0.193]"
+LightGBM (text),0.701,78.898,490.981,0.097,"[0.007, 0.190]"
+LightGBM (text + photo),0.644,72.042,456.182,0.041,"[-0.048, 0.133]"
+Neural net (text + photo),0.707,74.621,467.519,0.103,"[0.010, 0.199]"
+Expert + AI,0.575,59.715,397.205,-0.029,"[-0.088, 0.032]"
